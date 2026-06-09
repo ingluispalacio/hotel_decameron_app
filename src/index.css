@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+:root {
+  --color-primary: #d94a4a;
+  --color-primary-dark: #b93838;
+  --color-background: #f5f5f5;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-accent: #f4d35e;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: Inter, sans-serif;
+}
